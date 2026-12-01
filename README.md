@@ -8,6 +8,21 @@
 
 ---
 
+> # ⚠️ 已停更 / DEPRECATED
+>
+> **本仓库已停止更新，不再维护。** 这是一个从上游 fork 的庞大工程（682 个类、数十个 YAML、零自动化测试），
+> 存在兼容性差、perk 靠权限节点堆砌、缺少反刷机制等残次问题，已不宜继续使用。
+>
+> ✅ **RPG 技能玩法已被重写合并进 [StarRealm](https://github.com/ChaosSurvivalProject/StarRealm)**：
+> 纯 Java 领域层实现 14 项技能（线性/指数经验曲线、等级上限、perk 倍率、单次经验上限反刷），
+> 并**全新设计了一套 70+ 项成就体系**（11 分类、稀有度、前置条件、成就点与 8 级称号），
+> 与国家的阵营/领土/签到/聊天/地图等系统全联动，服务端权威、可测试、可持续维护。
+>
+> 请前往 👉 **https://github.com/ChaosSurvivalProject/StarRealm** 获取正式版本与可下载生成物（Releases）。
+> 本仓库仅作历史存档，不再接受 Issue 与合并请求。
+
+---
+
 # mcMMO
 The #1 RPG Mod for Minecraft
 
